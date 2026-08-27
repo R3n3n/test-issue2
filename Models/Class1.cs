@@ -1,6 +1,7 @@
 ﻿namespace Models;
 
-public class Tenants
+public class TenantApp
 {
     public int Id { get; set; }
+    public String Name { get; set; } = String.Empty;
 }
